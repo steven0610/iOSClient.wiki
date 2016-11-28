@@ -26,10 +26,11 @@ clang: error: no input files ”
 这是由于SDWebImage 使用了内部module。所以我们 cd iOSClient/Src/Common/ThirdParty/SDWebImage/ 进入到SD的目录。
 
 git submodule init
+
 git submodule update
 
 等待拉取代码完成。
 
 **step 4**
 
-等待下载完成，就可以使用iOSClien 编译了。
+等待下载完成，就可以使用iOSClient 编译了。
